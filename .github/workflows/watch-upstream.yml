@@ -1,7 +1,7 @@
 name: Watch upstream releases
 
-# Every hour: when Metamod:Source, CounterStrikeSharp, MultiAddonManager or MatchZy has a newer stable
-# release than plugins/catalog.json, open one issue per version with both SHA-256 values and the
+# Every hour: when Metamod:Source, CounterStrikeSharp, MultiAddonManager or MatchZy has a newer
+# release than plugins/catalog.json, open (or update) one issue per plugin with both SHA-256 values and the
 # catalog entry ready to paste. It never edits, merges or signs the list.
 # A pull request that changes this job runs it with --dry-run (prints the issues, opens none).
 on:

@@ -32,7 +32,7 @@ Each release includes SHA256SUMS. On Windows, compare it with `Get-FileHash .\sm
 
 To publish a plugin update: change the version, URL and SHA-256, raise `serial` by one, and merge to main. The Sign plugin list workflow waits for the owner's approval, signs the list with the `PLUGIN_SIGNING_KEY` secret of the `plugin-signing` environment, commits the `.sig`, and rebuilds the site. Until the new signature is published, hosts keep the list they have.
 
-The Watch upstream releases workflow checks every hour (and from its Run workflow button) for a newer stable release of those four plugins. For each new version it opens one issue, labelled `upstream-release`, with both SHA-256 values and the catalog entry ready to paste. It never edits, merges or signs the list. GitHub turns off a scheduled workflow after 60 days without a commit to this repository; re-enable it on the Actions tab if that happens.
+The Watch upstream releases workflow checks every hour (and from its Run workflow button) for a newer release of those four plugins (stable only, except Metamod 2.0, which upstream publishes only as pre-releases). It keeps one open issue per plugin, labelled `upstream-release`, with both SHA-256 values and the catalog entry ready to paste. It never edits, merges or signs the list. GitHub turns off a scheduled workflow after 60 days without a commit to this repository; re-enable it on the Actions tab if that happens.
 
 ## Maintainers
 
