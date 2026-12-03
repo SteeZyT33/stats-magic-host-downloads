@@ -3,8 +3,8 @@
     python tools/watch_upstream.py             open an issue per new release (needs GH_TOKEN, gh)
     python tools/watch_upstream.py --dry-run   print the issues instead
 
-For each plugin it reads the newest stable GitHub release (drafts and pre-releases are skipped), and when
-that version is newer than the list's it downloads the Windows and Linux files, computes their SHA-256 and
+For each plugin it reads the newest stable GitHub release with the same major version as our pin (drafts and
+pre-releases are skipped). When that version is newer than the list's it downloads the Windows and Linux files, computes their SHA-256 and
 opens one issue per plugin version with the catalog.json entry ready to paste. It never edits the list,
 merges or signs: a person makes the list change and approves the Sign plugin list run as before.
 """
@@ -76,9 +76,15 @@ def _request(url: str) -> urllib.request.Request:
     return urllib.request.Request(url, headers=headers)
 
 
-def latest_release(repo: str) -> dict:
-    with urllib.request.urlopen(_request(f"https://api.github.com/repos/{repo}/releases/latest"), timeout=60) as r:
-        return json.load(r)
+def newest_release(spec: dict, current: str) -> dict | None:
+    """The newest stable release with the same major version as our pin (Metamod's "latest" is the 1.x line)."""
+    url = f"https://api.github.com/repos/{spec['repo']}/releases?per_page=50"
+    with urllib.request.urlopen(_request(url), timeout=60) as r:
+        releases = json.load(r)
+    major = version_key(current)[:1]
+    stable = [release for release in releases if not release["draft"] and not release["prerelease"]
+              and version_key(spec["version"](release["tag_name"]))[:1] == major]
+    return max(stable, key=lambda release: version_key(spec["version"](release["tag_name"])), default=None)
 
 
 def sha256_of(url: str) -> str:
@@ -177,7 +183,10 @@ def main(argv: list[str]) -> int:
     seen = set() if dry_run else existing_titles()
     for key, spec in UPSTREAM.items():
         current = catalog["plugins"][key]["version"]
-        release = latest_release(spec["repo"])
+        release = newest_release(spec, current)
+        if release is None:
+            print(f"{spec['name']}: no stable release with the same major version as {current}")
+            continue
         version = spec["version"](release["tag_name"])
         if version_key(version) <= version_key(current):
             print(f"{spec['name']}: {current} is current (upstream {version})")
