@@ -1,0 +1,31 @@
+name: Watch upstream releases
+
+# Every hour: when Metamod:Source, CounterStrikeSharp, MultiAddonManager or MatchZy has a newer stable
+# release than plugins/catalog.json, open one issue per version with both SHA-256 values and the
+# catalog entry ready to paste. It never edits, merges or signs the list.
+# A pull request that changes this job runs it with --dry-run (prints the issues, opens none).
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  pull_request:
+    paths: [.github/workflows/watch-upstream.yml, tools/watch_upstream.py]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency: watch-upstream
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Check upstream releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRY_RUN: ${{ github.event_name == 'pull_request' && '--dry-run' || '' }}
+        run: python3 tools/watch_upstream.py $DRY_RUN
