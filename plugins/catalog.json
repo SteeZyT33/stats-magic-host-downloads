@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "serial": 5,
+  "serial": 6,
   "sm_host": {
-    "version": "1.14.30",
-    "notes": "Map pool shows every community map and scrolls with the arrow keys or mouse wheel. Game rules lists the same presets as the website, league presets included.",
+    "version": "1.14.41",
+    "notes": "SM² shows Amara on its taskbar button and no longer flickers while idle. Update from SM² now works on Windows. Bigger text in SM², stats controls, Setup fixes, and updating from the website.",
     "windows_setup": {
-      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.30/StatsMagicHost-Setup.exe",
-      "sha256": "42cf7e6727f9031359bb7b52fc9537a85a0115654ffb8dc2e266abb5dd348252"
+      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.41/StatsMagicHost-Setup.exe",
+      "sha256": "e7c8bd1d15e95f4d444b34eaa6e8bb9db7c2108888c89e9a74d5c164307a272e"
     }
   },
   "plugins": {
