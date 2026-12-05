@@ -18,6 +18,7 @@ import re
 import subprocess
 import sys
 import urllib.request
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 CATALOG = Path(__file__).resolve().parent.parent / "plugins" / "catalog.json"
@@ -208,6 +209,11 @@ def main(argv: list[str]) -> int:
         still_open = next((issue for issue in issues if issue["state"] == "OPEN"
                            and issue["title"].startswith(prefix)), None)
         downloads, missing = downloads_for(spec, version, release)
+        published = datetime.fromisoformat(release["published_at"].replace("Z", "+00:00"))
+        if missing and datetime.now(timezone.utc) - published < timedelta(hours=6):
+            # Upstream may still be uploading; a later run sees the whole release.
+            print(f"{spec['name']}: {version} is missing {', '.join(missing)}; waiting for the upload to finish")
+            continue
         body = issue_body(key, spec, current, version, release, downloads, missing, serial)
         if dry_run:
             print(f"--- {title}\n{body}\n")
