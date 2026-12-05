@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "serial": 7,
+  "serial": 8,
   "sm_host": {
-    "version": "1.14.43",
-    "notes": "SM² shows Amara on the taskbar, fits the window after Maximize, keeps the Servers panel steady and shows a server list in small windows. Create a Steam collection.",
+    "version": "1.14.47",
+    "notes": "COD style movement add-on, hosts send finished games to the league (Send to league on/off in SM²), SM² fits Maximize and wide windows with bigger text, and the Linux package installs ICU for plugins and Map vote.",
     "windows_setup": {
-      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.43/StatsMagicHost-Setup.exe",
-      "sha256": "d00d44a326a12e65444b4a37e988a5fdaf3816b10b9510262f6a6266c6dbba51"
+      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.47/StatsMagicHost-Setup.exe",
+      "sha256": "90d3f42c86ebb14128d77d95974cd90c3bd40f320c0a714eee351774e4c3fc7c"
     }
   },
   "plugins": {
