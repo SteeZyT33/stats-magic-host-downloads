@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "serial": 8,
+  "serial": 9,
   "sm_host": {
-    "version": "1.14.47",
-    "notes": "COD style movement add-on, hosts send finished games to the league (Send to league on/off in SM²), SM² fits Maximize and wide windows with bigger text, and the Linux package installs ICU for plugins and Map vote.",
+    "version": "1.14.78",
+    "notes": "Retakes and AFK manager switches, your own plugins and checked plugins (Players bet) on the Plugins tab, terminal commands (sm2 list, sm2 start NAME), more Console tab commands, ping checks, steadier servers and player count, a quiet tray stop, SM² text size set once at open, and the standard folder layout (Program Files\\StatsMagic, C:\\StatsMagic\\cs2).",
     "windows_setup": {
-      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.47/StatsMagicHost-Setup.exe",
-      "sha256": "90d3f42c86ebb14128d77d95974cd90c3bd40f320c0a714eee351774e4c3fc7c"
+      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.78/StatsMagicHost-Setup.exe",
+      "sha256": "e15cc93711b97e721e0d2005ec33ab731df2f75b57e6ffdc2fbb39f5040774ab"
     }
   },
   "plugins": {
@@ -76,5 +76,25 @@
         }
       }
     }
-  }
+  },
+  "checked": [
+    {
+      "name": "PlayersBet",
+      "title": "Players bet",
+      "by": "Dliix66",
+      "license": "MIT",
+      "about": "Dead players bet their round money on which team wins.",
+      "version": "1.1.3",
+      "url": "https://github.com/Dliix66/CS2-PlayersBet/releases/download/v1.1.3/version-1.1.3.zip",
+      "sha256": "fa767f0d88ebc45789220ccb6ac90c4f50e10575b4dc77b67786b1a011da2bfe",
+      "folders": [
+        [
+          "addons/counterstrikesharp/plugins/PlayersBet",
+          "plugins/PlayersBet"
+        ]
+      ],
+      "beside_matchzy": false,
+      "min_host": "1.14.78"
+    }
+  ]
 }
