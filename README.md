@@ -6,7 +6,7 @@ Public distribution of Stats Magic Host by Amara’s Lab. This repository contai
 
 ## Windows
 
-Download [the latest sm-host for Windows](https://github.com/SteeZyT33/stats-magic-host-downloads/releases/latest/download/sm-host-windows-amd64.zip) ([release notes](https://github.com/SteeZyT33/stats-magic-host-downloads/releases/latest)), extract the ZIP, and run `sm-host.exe`. Keep the `_internal` directory beside the executable. Follow the prompts and pair using the code from your Stats Magic website.
+Download Stats Magic Host + SM² Setup from [the latest release](https://github.com/SteeZyT33/stats-magic-host-downloads/releases/latest) (`StatsMagicHost-Setup.exe`, or `StatsMagicHost-HostOnly-Setup.exe` for the host alone) and run it. The older 1.13 host-only ZIP is in [the sm-host-v releases](https://github.com/SteeZyT33/stats-magic-host-downloads/releases?q=sm-host-v1.13): extract `sm-host-windows-amd64.zip` and run `sm-host.exe`. Keep the `_internal` directory beside the executable. Follow the prompts and pair using the code from your Stats Magic website.
 
 The package is unsigned. Windows may show a SmartScreen warning.
 
@@ -20,7 +20,7 @@ wget -qO- https://steezyt33.github.io/stats-magic-apt/setup.sh | sudo sh
 
 Then pair with `sudo sm2-setup pair` and open SM² with `sm2`. `sudo apt upgrade` keeps it up to date.
 
-The older host-only build: download [the latest sm-host for Linux](https://github.com/SteeZyT33/stats-magic-host-downloads/releases/latest/download/sm-host-linux-amd64.tar.gz), then run `tar -xzf sm-host-linux-amd64.tar.gz` and start `./sm-host` from the extracted folder. Pair using the code from your Stats Magic website. Linux packages are included from v1.13.4 onward.
+The older host-only build: download `sm-host-linux-amd64.tar.gz` from [the newest sm-host-v release](https://github.com/SteeZyT33/stats-magic-host-downloads/releases?q=sm-host-v1.13), then run `tar -xzf sm-host-linux-amd64.tar.gz` and start `./sm-host` from the extracted folder. Pair using the code from your Stats Magic website. Linux packages are included from v1.13.4 onward.
 
 ## Integrity
 
@@ -38,4 +38,4 @@ The Watch upstream releases workflow checks every hour (and from its Run workflo
 
 Only publish reviewed release packages and public documentation here. Never upload device.json, credentials, local state, private logs, or a checkout of the application repository. Do not overwrite existing release assets: publish a new version for changes.
 
-Releases are published here automatically by the CS2-Stats-Magic release workflow. index.html links to the latest release and reads its version, sizes and checksums from the GitHub API, so it needs no edit per release. latest.json is not updated automatically. The website is served by GitHub Pages from main at the repository root. Custom domain target: downloads.amaras-lab.com. DNS CNAME target: SteeZyT33.github.io.
+Releases are published here automatically by the CS2-Stats-Magic release workflow. "Latest" is the newest SM² Setup release (sm2-v…); plugin and 1.13 releases are published without it. index.html finds the newest Setup release and the newest sm-host-v release by tag and reads their versions, sizes and checksums from the GitHub API, so it needs no edit per release. latest.json is not updated automatically. The website is served by GitHub Pages from main at the repository root. Custom domain target: downloads.amaras-lab.com. DNS CNAME target: SteeZyT33.github.io.
