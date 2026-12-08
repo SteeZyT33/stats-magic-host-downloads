@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "serial": 10,
+  "serial": 11,
   "sm_host": {
-    "version": "1.14.92",
-    "notes": "Minecraft: Java Edition servers (worlds, backups, Geyser and Floodgate), SM²'s Console gets the MatchZy row, Players with Kick and All commands, SM² shows game pack servers, a firewall line after a failed reachability test, an Address name in every connect line, and no false update-task warning in Setup.",
+    "version": "1.14.93",
+    "notes": "Minecraft: Java Edition servers (worlds, backups, Geyser and Floodgate), SM²'s Console gets the MatchZy row, Players with Kick and All commands, SM² shows game pack servers, a firewall line after a failed reachability test, an Address name in every connect line, no false update-task warning in Setup, and Minecraft servers now install on Windows.",
     "windows_setup": {
-      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.92/StatsMagicHost-Setup.exe",
-      "sha256": "7aa1112ec9c34264c6510748a107847777ff2371ea2fd8be07315a7b5de16c4a"
+      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.93/StatsMagicHost-Setup.exe",
+      "sha256": "68cd27a99162a1084aee199bc154b96ab17c52c752b8aeacb360188e4a293419"
     }
   },
   "plugins": {
