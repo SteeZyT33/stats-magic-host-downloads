@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "serial": 9,
+  "serial": 10,
   "sm_host": {
-    "version": "1.14.78",
-    "notes": "Retakes and AFK manager switches, your own plugins and checked plugins (Players bet) on the Plugins tab, terminal commands (sm2 list, sm2 start NAME), more Console tab commands, ping checks, steadier servers and player count, a quiet tray stop, SM² text size set once at open, and the standard folder layout (Program Files\\StatsMagic, C:\\StatsMagic\\cs2).",
+    "version": "1.14.92",
+    "notes": "Minecraft: Java Edition servers (worlds, backups, Geyser and Floodgate), SM²'s Console gets the MatchZy row, Players with Kick and All commands, SM² shows game pack servers, a firewall line after a failed reachability test, an Address name in every connect line, and no false update-task warning in Setup.",
     "windows_setup": {
-      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.78/StatsMagicHost-Setup.exe",
-      "sha256": "e15cc93711b97e721e0d2005ec33ab731df2f75b57e6ffdc2fbb39f5040774ab"
+      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.92/StatsMagicHost-Setup.exe",
+      "sha256": "7aa1112ec9c34264c6510748a107847777ff2371ea2fd8be07315a7b5de16c4a"
     }
   },
   "plugins": {
