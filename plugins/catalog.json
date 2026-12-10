@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "serial": 16,
+  "serial": 17,
   "sm_host": {
-    "version": "1.14.98",
-    "notes": "Minecraft: Java Edition servers (worlds, backups, Geyser and Floodgate), SM²'s Console gets the MatchZy row, Players with Kick and All commands, SM² shows game pack servers, a firewall line after a failed reachability test, an Address name in every connect line, no false update-task warning in Setup, Minecraft servers that install on Windows, Vanilla (Mojang's own server) as a Minecraft choice, Fabric servers with a Mods tab, NeoForge servers, Minecraft servers from Modrinth modpacks, and Minecraft servers that install on Windows.",
+    "version": "1.14.102",
+    "notes": "Minecraft servers (Vanilla, Paper, Fabric, NeoForge, Modrinth modpacks) on Windows and Linux, groundwork for more games, and one press of Update on the computer's row.",
     "windows_setup": {
-      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.98/StatsMagicHost-Setup.exe",
-      "sha256": "3453a3c6500d5aaca0190beeec3fd0f47a5f403541471749514e8e52a304655d"
+      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.102/StatsMagicHost-Setup.exe",
+      "sha256": "ab9f8dd32aa4635a97b5504a7a6b454dc511a9aae6bf73405ff8dc957e3042ea"
     }
   },
   "plugins": {
