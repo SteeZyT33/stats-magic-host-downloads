@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "serial": 17,
+  "serial": 18,
   "sm_host": {
-    "version": "1.14.102",
-    "notes": "Minecraft servers (Vanilla, Paper, Fabric, NeoForge, Modrinth modpacks) on Windows and Linux, groundwork for more games, and one press of Update on the computer's row.",
+    "version": "1.14.108",
+    "notes": "Minecraft servers start even after their folder was opened in File Explorer, Minecraft server icons, and more groundwork for new games.",
     "windows_setup": {
-      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.102/StatsMagicHost-Setup.exe",
-      "sha256": "ab9f8dd32aa4635a97b5504a7a6b454dc511a9aae6bf73405ff8dc957e3042ea"
+      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.108/StatsMagicHost-Setup.exe",
+      "sha256": "698aed70a59fe86a545195c29fdf02ecb27bfb43b64ae716278bffb5908e9e56"
     }
   },
   "plugins": {
