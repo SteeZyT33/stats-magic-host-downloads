@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "serial": 18,
+  "serial": 19,
   "sm_host": {
-    "version": "1.14.108",
-    "notes": "Minecraft servers start even after their folder was opened in File Explorer, Minecraft server icons, and more groundwork for new games.",
+    "version": "1.14.114",
+    "notes": "Hytale and Rust servers, Minecraft on Purpur and Forge, and groundwork for Palworld, Valheim, Satisfactory and Factorio.",
     "windows_setup": {
-      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.108/StatsMagicHost-Setup.exe",
-      "sha256": "698aed70a59fe86a545195c29fdf02ecb27bfb43b64ae716278bffb5908e9e56"
+      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.114/StatsMagicHost-Setup.exe",
+      "sha256": "f15d62a4c8d911669fd1ae056770ad1d5d7ab5424e8bd5a0f71abd4deb881394"
     }
   },
   "plugins": {
