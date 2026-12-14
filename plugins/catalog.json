@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "serial": 19,
+  "serial": 20,
   "sm_host": {
-    "version": "1.14.114",
-    "notes": "Hytale and Rust servers, Minecraft on Purpur and Forge, and groundwork for Palworld, Valheim, Satisfactory and Factorio.",
+    "version": "1.14.129",
+    "notes": "Palworld, Factorio, Valheim (with mods) and Satisfactory servers, host auto-update in Computer settings, and a steadier SM² screen.",
     "windows_setup": {
-      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.114/StatsMagicHost-Setup.exe",
-      "sha256": "f15d62a4c8d911669fd1ae056770ad1d5d7ab5424e8bd5a0f71abd4deb881394"
+      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.129/StatsMagicHost-Setup.exe",
+      "sha256": "f06e5e0fbf5a05b5f8626e1a08355d438ee66d103856f08724ceb96ff0c92431"
     }
   },
   "plugins": {
