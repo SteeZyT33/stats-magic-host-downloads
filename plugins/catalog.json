@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "serial": 21,
+  "serial": 22,
   "sm_host": {
     "version": "1.14.132",
     "notes": "Add any Modrinth plugin or mod to Minecraft, start Minecraft from your own jar, and new SM² screens for Palworld players and Satisfactory saves.",
@@ -59,11 +59,11 @@
       }
     },
     "statsmagic_mapvote": {
-      "version": "0.3.4",
+      "version": "0.4.0",
       "downloads": {
         "any": {
-          "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/statsmagic-mapvote-v0.3.4/StatsMagic.MapVote-0.3.4.zip",
-          "sha256": "e72aa48d387691eee305cfcf1f2ee8716d4e05e9196ccd77b008f57739f39c75"
+          "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/statsmagic-mapvote-v0.4.0/StatsMagic.MapVote-0.4.0.zip",
+          "sha256": "139e29c560b0d3d1baf24262ca24f803b9992805e0ad5b126e9a4223e2262466"
         }
       }
     },
