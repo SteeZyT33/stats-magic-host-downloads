@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "serial": 23,
+  "serial": 24,
   "sm_host": {
-    "version": "1.14.153",
-    "notes": "Some maps can play another game mode, scheduled backups (also to S3 storage), the SM² local API, and game packs you can try or draft yourself.",
+    "version": "1.14.156",
+    "notes": "Factorio servers start again with the whitelist off, and Rust servers finish loading.",
     "windows_setup": {
-      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.153/StatsMagicHost-Setup.exe",
-      "sha256": "6943424292dc235e5d928c6685c79f8c90536ee85170166cfe81dbf6db1f9e5e"
+      "url": "https://github.com/SteeZyT33/stats-magic-host-downloads/releases/download/sm2-v1.14.156/StatsMagicHost-Setup.exe",
+      "sha256": "9a2d190cf0383f2be29aa9ac3c7d08760a7278e8d10334dc5a20136d63cb4c8e"
     }
   },
   "plugins": {
